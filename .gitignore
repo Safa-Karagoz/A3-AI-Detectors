@@ -1,0 +1,5 @@
+data/
+.ipynb_checkpoints/
+.DS_Store
+__pycache__/
+A3_cleaned_team.csv

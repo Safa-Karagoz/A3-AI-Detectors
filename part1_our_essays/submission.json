@@ -1,0 +1,47 @@
+{
+  "share_permission": false,
+  "essays": [
+    {
+      "file": "1_human_news_frame",
+      "prompt": "News Frame Analysis (Disinformation Detox): Choose two news articles from different outlets that cover the same event or issue. Analyze how each article frames the story (headline, type of frame, word choice, sources, and what is emphasized or omitted) and explain how these framing choices shape readers' understanding of the issue.",
+      "authorship": "Entirely written by me",
+      "class": "Other",
+      "grade": "A"
+    },
+    {
+      "file": "2_human_surveillance",
+      "prompt": "Research essay (Research in the Disciplines: Technology) answering the research question: How do large tech companies harm society from having a dominant market position and significant influence in people's daily lives, including the ability to shape politics, narratives and more through their platforms, products and lobbying? Use scholarly and popular sources and theoretical frameworks.",
+      "authorship": "Entirely written by me",
+      "class": "English",
+      "grade": "A"
+    },
+    {
+      "file": "3_ai_news_frame",
+      "prompt": "News Frame Analysis (Disinformation Detox): Choose two news articles from different outlets that cover the same event or issue. Analyze how each article frames the story (headline, type of frame, word choice, sources, and what is emphasized or omitted) and explain how these framing choices shape readers' understanding of the issue.",
+      "authorship": "AI-generated",
+      "class": "Other",
+      "grade": "NA"
+    },
+    {
+      "file": "4_ai_surveillance",
+      "prompt": "Research essay (Research in the Disciplines: Technology) answering the research question: How do large tech companies harm society from having a dominant market position and significant influence in people's daily lives, including the ability to shape politics, narratives and more through their platforms, products and lobbying? Use scholarly and popular sources and theoretical frameworks.",
+      "authorship": "AI-generated",
+      "class": "English",
+      "grade": "NA"
+    },
+    {
+      "file": "5_human_grammar_ai_medbeds",
+      "prompt": "Disinformation Detox midterm: Choose a real example of online misinformation, explain whether it is misinformation or disinformation, and analyze it using course frameworks (Carl Sagan's scientific process / baloney detection and the political economy of media), including its creator, content, spread, and what fact-checking would reveal.",
+      "authorship": "Written by me, but grammar was corrected by AI",
+      "class": "Other",
+      "grade": "A"
+    },
+    {
+      "file": "6_partly_ai_policy_memo",
+      "prompt": "Final policy memo to the President on a current federal policy issue (federal scientific research funding at the NIH and NSF): give a BLUF, evaluate policy options against political feasibility, economic impact, administrative feasibility, and equity, and make recommendations with implementation steps.",
+      "authorship": "Partly written by me, partly by AI",
+      "class": "Other",
+      "grade": "A"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Teammate A (Claude Code)
+
+1. Here is the assignment for Assignment 3 Part 2: Evaluating AI Detectors. We did Part 1 in our AI Detector Essays folder. Look at it and understand it, give me a rundown of what we need to do, and divide the work into 3 roles.
+2. Are roles A and B only coding?
+3. Give me the roles in a short, simple text format I can send to the group chat.
+4. What do you mean by the "AI" label?
+5. Write a message for the group chat. I'm thinking "grammar corrected by AI" counts as human and "partly AI" counts as AI. Is that all there is to the label question?
+6. I'm Part A, so get started on it. Download the data you need from CodeBench.
+7. Double check the work and make a new git repo with only what the group needs, including any of our Part 1 work that's useful.

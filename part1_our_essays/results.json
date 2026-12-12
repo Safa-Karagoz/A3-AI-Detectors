@@ -1,0 +1,114 @@
+{
+  "1_human_news_frame": {
+    "gptzero": {
+      "label": "Human",
+      "ai": 7,
+      "detail": "uncertain; AI 7 / Mixed 37 / Human 56 (homepage scan, logged out)"
+    },
+    "originality": {
+      "label": "Mixed",
+      "ai": 72,
+      "detail": "72% Likely AI / 28% Likely Original, Originality 5.0"
+    },
+    "sapling": {
+      "fake": 97.5,
+      "detail": "Likely AI-generated; first 5000 of 6010 chars"
+    },
+    "pangram": {
+      "ai": 100,
+      "detail": "AI Generated; 910 words scanned; 'This text appears to have been paraphrased or rewritten'"
+    }
+  },
+  "2_human_surveillance": {
+    "gptzero": {
+      "label": "Human",
+      "ai": 6,
+      "detail": "highly confident entirely human; AI 6 / Mixed 0 / Human 94"
+    },
+    "originality": {
+      "label": "AI",
+      "ai": 92
+    },
+    "sapling": {
+      "fake": 73.0,
+      "detail": "Likely AI-generated; first 5000 of 6427 chars"
+    },
+    "pangram": {
+      "ai": 77,
+      "detail": "AI Detected; mix of AI and human; 947 words scanned"
+    }
+  },
+  "3_ai_news_frame": {
+    "gptzero": {
+      "label": "AI",
+      "ai": 100,
+      "detail": "highly confident AI"
+    },
+    "originality": {
+      "label": "AI",
+      "ai": 96
+    },
+    "sapling": {
+      "fake": 97.5
+    },
+    "pangram": {
+      "ai": 100,
+      "detail": "AI Generated; 765 words scanned"
+    }
+  },
+  "4_ai_surveillance": {
+    "gptzero": {
+      "label": "AI",
+      "ai": 100,
+      "detail": "highly confident AI"
+    },
+    "originality": {
+      "label": "AI",
+      "ai": 96
+    },
+    "sapling": {
+      "fake": 97.2
+    },
+    "pangram": {
+      "ai": 100,
+      "detail": "AI Generated; 771 words scanned"
+    }
+  },
+  "5_human_grammar_ai_medbeds": {
+    "gptzero": {
+      "label": "AI",
+      "ai": 100,
+      "detail": "highly confident AI"
+    },
+    "originality": {
+      "label": "AI",
+      "ai": 94
+    },
+    "sapling": {
+      "fake": 86.7,
+      "detail": "first 5000 of 5027 chars"
+    },
+    "pangram": {
+      "ai": 100,
+      "detail": "AI Generated; 758 words scanned"
+    }
+  },
+  "6_partly_ai_policy_memo": {
+    "gptzero": {
+      "label": "AI",
+      "ai": 100,
+      "detail": "highly confident AI"
+    },
+    "originality": {
+      "label": "AI",
+      "ai": 92
+    },
+    "sapling": {
+      "fake": 97.4
+    },
+    "pangram": {
+      "ai": 100,
+      "detail": "AI Generated; 712 words scanned"
+    }
+  }
+}
